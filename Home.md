@@ -51,8 +51,8 @@ SS6Playerの対応しているフォーマットバージョンを確認し、�
   //---- 
   //プレイヤーが共有するエフェクトバッファを作成します。
   //バッファは常駐されますのでゲーム起動時等に1度行ってください。
-  auto ss5man = ss::SS5Manager::getInstance();
-  ss5man->createEffectBuffer(1024);			//エフェクト用バッファの作成
+  auto ssman = ss::SSPManager::getInstance();
+  ssman->createEffectBuffer(1024);			//エフェクト用バッファの作成
   //---- 
 
   auto resman = ss::ResourceManager::getInstance();
