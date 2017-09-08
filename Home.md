@@ -46,7 +46,7 @@ SS6Playerの対応しているフォーマットバージョンを確認し、�
   [Xcodeの場合はこちらのFAQを参考にしてみてください。](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/issues/42)  
   例として sample.sspj を変換して作られた sample.ssbp に含まれるアニメーションを再生する場合は以下の様になります。  
   ```
-  #include "SS5Player.h"
+  #include "SS6Player.h"
 
   //---- 
   //プレイヤーが共有するエフェクトバッファを作成します。
