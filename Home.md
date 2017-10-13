@@ -15,8 +15,8 @@ OPTPiX SpriteStudio 6 で制作したアニメーションデータを Cocos2d-x
 過去バージョンについては[対応バージョン一覧](https://github.com/SpriteStudio/SS6PlayerForCocos2d-x/wiki/%E5%AF%BE%E5%BF%9C%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E4%B8%80%E8%A6%A7
 )を参照してください。  
 - 対応するCocos2d-xのバージョン  
-v3系プレイヤー：v3.15.1 での動作検証をしています。  
-Visual Studio Communityで動作を確認しています。  
+v3系プレイヤー：v3.16.0 での動作検証をしています。  
+Visual Studio Community 2017で動作を確認しています。  
 **※上記以外のバージョン、および非正式版(アルファ、ベータ、rc 等)については動作保証していません。  
 また、今後も基本的に正式版のみへの対応となりますのでご注意下さい。**  
 
@@ -46,23 +46,41 @@ SS6Playerの対応しているフォーマットバージョンを確認し、�
   [Xcodeの場合はこちらのFAQを参考にしてみてください。](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/issues/42)  
   例として sample.sspj を変換して作られた sample.ssbp に含まれるアニメーションを再生する場合は以下の様になります。  
   ```
-  #include "SS6Player.h"
+  #include "./SSPlayer/SS6Player.h"
 
-  //---- 
-  //プレイヤーが共有するエフェクトバッファを作成します。
-  //バッファは常駐されますのでゲーム起動時等に1度行ってください。
-  auto ssman = ss::SSPManager::getInstance();
-  ssman->createEffectBuffer(1024);			//エフェクト用バッファの作成
-  //---- 
+  
+  // SS6プレイヤーの宣言
+  ss::SSPlayerControl *ssplayer;
+  ss::ResourceManager *resman;
 
-  auto resman = ss::ResourceManager::getInstance();
-  resman->addData("sample.ssbp");
 
-  auto player = ss::Player::create();
-  player->setData("sample");		// ssbpファイル名（拡張子不要）
-  player->play("sample/anime1");	// アニメーション名を指定(ssae名/アニメーションの形で指定してください)
-  player->setPosition(200, 200);
-  this->addChild(player);
+  //プレイヤーを使用する前の初期化処理
+  //この処理はアプリケーションの初期化で１度だけ行ってください。
+  ss::SSPlatformInit();
+
+  //リソースマネージャの作成
+  resman = ss::ResourceManager::getInstance();
+  //プレイヤーを使用する前の初期化処理ここまで
+
+
+  //プレイヤーの作成
+  ssplayer = ss::Player::create();
+
+  //アニメデータをリソースに追加
+  //それぞれのプラットフォームに合わせたパスへ変更してください。
+  resman->addData("character_template_comipo/character_template1.ssbp");
+  //プレイヤーにリソースを割り当て
+  ssplayer->getSSPInstance()->setData("character_template1");					// ssbpファイル名（拡張子不要）
+  //再生するモーションを設定
+  ssplayer->getSSPInstance()->play("character_template_3head/stance");		// アニメーション名を指定(ssae名/アニメーション名)
+
+
+  //表示位置を設定
+  Size size = cocos2d::Director::getInstance()->getWinSize();
+  ssplayer->getSSPInstance()->setPosition(size.width / 2, size.height / 2);
+
+  //プレイヤーをゲームシーンに追加
+  this->addChild(ssplayer, 10);
   ```
 
 
@@ -91,12 +109,9 @@ SS6Playerの対応しているフォーマットバージョンを確認し、�
   //平行投影の設定
   director->setProjection(kCCDirectorProjection2D);
   ```
-　  
-  X回転、Y回転、Z回転の２つを組み合わせて回転する場合、パーツの原点を中央から変更していると描画結果がSS6と異なります。  
 
-- モーションブレンドについて  
-  モーションブレンド再生を行うためには遷移前、遷移先のアニメーションの条件を満たす必要があります。  
-  必要な条件は[こちらを参照してください。](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/issues/43)  
+- パーツカラーについて
+  パーツカラーアトリビュートは乗算のみの対応となります。
 
 - [対応している機能の一覧表](https://docs.google.com/spreadsheets/d/1mdBaMO6QUVNh6cpvN7WeA5BDknqBgtwkl2QUUFTEuEE/
 )
