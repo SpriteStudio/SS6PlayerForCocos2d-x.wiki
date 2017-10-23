@@ -1,6 +1,6 @@
 ========================================================
 
-# SS6Player For Cocos2d-x　v1.0.0
+# SS6Player For Cocos2d-x v1.0.0
 
   Copyright(C) Web Technology Corp. All rights reserved.
 
@@ -23,6 +23,8 @@ Visual Studio Community 2017で動作を確認しています。
 - 対応するSpriteStudio 6 SDKのバージョン  
 対応するssbpファイルのフォーマットバージョンは5です。  
 OPTPiX SpriteStudio 6 SDK v1.0.0に含まれるSs6Converterで動作確認をしています。  
+※SS6Player For Cocos2d-x　v1.0.0ではメッシュパーツ、マスクパーツには未対応となります。
+メッシュパーツ、マスクパーツについては随時対応していきます。  
 
 - 対応するSpriteStudio 6 のバージョン  
 OPTPiX SpriteStudio Ver.6.0.0に対応しています。    
