@@ -90,7 +90,8 @@ SS6Playerの対応しているフォーマットバージョンを確認し、�
 再生、制御方法については[SS6Player.h](https://github.com/SpriteStudio/SS6PlayerForCocos2d-x/blob/master/Players/Cocos2d-x_v3/SS6Player.h) のPlayer クラスのコメントをご覧ください。
 
 ## <a name="sample">サンプルプログラム
-- samples\cocos2d-xにcocos2d-x のサンプルプログラムが含まれています。
+- samplesにcocos2d-x のサンプルプログラムが含まれています。
+- [SS5PlayerForCocos2d-x](https://github.com/SpriteStudio/SS5PlayerForCocos2d-x/wiki)のサンプルもご参照ください。
 
 ## <a name="multitex">マルチ解像度対応について
 - 解像度によって読み込むテクスチャを変更する  
