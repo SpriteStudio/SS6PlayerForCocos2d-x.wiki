@@ -112,9 +112,6 @@ SS6Playerの対応しているフォーマットバージョンを確認し、�
   director->setProjection(kCCDirectorProjection2D);
   ```
 
-- パーツカラーについて
-  パーツカラーアトリビュートは乗算のみの対応となります。
-
 - [対応している機能の一覧表](https://docs.google.com/spreadsheets/d/1mdBaMO6QUVNh6cpvN7WeA5BDknqBgtwkl2QUUFTEuEE/
 )
 
