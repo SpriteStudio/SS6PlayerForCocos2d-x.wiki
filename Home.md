@@ -1,6 +1,6 @@
 ========================================================
 
-# SS6Player For Cocos2d-x v1.0.0
+# SS6Player For Cocos2d-x v1.1.0
 
   Copyright(C) Web Technology Corp. All rights reserved.
 
@@ -21,10 +21,8 @@ Visual Studio Community 2017で動作を確認しています。
 また、今後も基本的に正式版のみへの対応となりますのでご注意下さい。**  
 
 - 対応するSpriteStudio 6 SDKのバージョン  
-対応するssbpファイルのフォーマットバージョンは5です。  
-OPTPiX SpriteStudio 6 SDK v1.0.0に含まれるSs6Converterで動作確認をしています。  
-※SS6Player For Cocos2d-x　v1.0.0ではメッシュパーツ、マスクパーツには未対応となります。
-メッシュパーツ、マスクパーツについては随時対応していきます。  
+対応するssbpファイルのフォーマットバージョンは6です。  
+OPTPiX SpriteStudio 6 SDK v1.1.0に含まれるSs6Converterで動作確認をしています。  
 
 - 対応するSpriteStudio 6 のバージョン  
 OPTPiX SpriteStudio Ver.6.0.0に対応しています。    
@@ -103,15 +101,6 @@ SS6Playerの対応しているフォーマットバージョンを確認し、�
   Playerクラスのメンバ関数setContentScaleEneble()にtrueを設定すると、cocosに設定されたスケールからUVを補正して表示します。  
 
 ## <a name="seigen">制限される機能
-
-- X回転、Y回転について  
-  cocos2d-x Ver3.x対応のSS5PlayerでX回転、Y回転を行う場合は、アプリケーションの初期化で平行投影を設定しないと描画結果がSS6と異なります。  
-　  
-  ```
-  auto director = Director::getInstance();
-  //平行投影の設定
-  director->setProjection(kCCDirectorProjection2D);
-  ```
 
 - [対応している機能の一覧表](https://docs.google.com/spreadsheets/d/1mdBaMO6QUVNh6cpvN7WeA5BDknqBgtwkl2QUUFTEuEE/
 )
