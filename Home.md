@@ -102,9 +102,15 @@ SS6Playerの対応しているフォーマットバージョンを確認し、�
   Playerクラスのメンバ関数setContentScaleEneble()にtrueを設定すると、cocosに設定されたスケールからUVを補正して表示します。  
 
 ## <a name="seigen">制限される機能
+### 使用可能なアトリビュートについて  
+SpriteStudio上で使用できるアトリビュートだけ表示するには、リポジトリに含まれる「plugins」フォルダを「マイドキュメント\SpriteStudio」にコピーしてください。  
+プロジェクト設定の互換性設定に以下の項目が増え、アトリビュートを制限する事が出来ます。    
+- SS6PlayerForCocos2d-x
+ 
+使用できるアトリビュートの詳細は互換性一覧を確認してください。  
+[OPTPiX SpriteStudio 互換性の比較表 SS6PlayerForCocos2d-x](
+https://docs.google.com/spreadsheets/d/1mdBaMO6QUVNh6cpvN7WeA5BDknqBgtwkl2QUUFTEuEE/)  
 
-- [対応している機能の一覧表](https://docs.google.com/spreadsheets/d/1mdBaMO6QUVNh6cpvN7WeA5BDknqBgtwkl2QUUFTEuEE/
-)
 
 ## <a name="download">ダウンロード
 
