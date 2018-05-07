@@ -14,7 +14,7 @@
 - [使用手順](https://github.com/SpriteStudio/SS6PlayerForCocos2d-x/wiki#use)
 - [リファレンス](https://github.com/SpriteStudio/SS6PlayerForCocos2d-x/wiki#reference)
 - [サンプルプログラム](https://github.com/SpriteStudio/SS6PlayerForCocos2d-x/wiki#sample)
-
+- [VisualStudioでビルドするための手順](https://github.com/SpriteStudio/SS6PlayerForCocos2d-x/wiki/VisualStudio%E3%81%A7%E3%83%93%E3%83%AB%E3%83%89%E3%81%99%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AE%E6%89%8B%E9%A0%86)
 ### ご注意
 - [マルチ解像度対応について](https://github.com/SpriteStudio/SS6PlayerForCocos2d-x/wiki#multitex)
 - [制限される機能](https://github.com/SpriteStudio/SS6PlayerForCocos2d-x/wiki#seigen)
