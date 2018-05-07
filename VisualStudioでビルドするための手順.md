@@ -2,7 +2,7 @@ Visual Studio Community 2017 でビルドする手順です。
 この記事はCocos2d-x Ver3.16を元に作成されています。
 
 ----
-- cocos2d-xを取得します。
+- cocos2d-xを取得します。  
 [http://www.cocos2d-x.org/download](http://www.cocos2d-x.org/download)からVer3を取得します。    
 Zipファイルを適当なフォルダに解凍します。  
 
