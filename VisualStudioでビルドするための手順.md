@@ -48,3 +48,5 @@ cocos new MyGame -p com.mycompany.mygame -l cpp -d D:\projects
 D:\projects\MyGame\proj.win32\MyGame.slnを開きます。
 プロジェクトの再ターゲットが表示されたらキャンセルし、プロジェクトウィンドウからlibbox2dとlibSpineの右クリックメニュー、プロジェクトの再ターゲットを選択し2017に変更します。  
 ソリューションをビルドします。  
+
+- プレイヤーの使用方法についてはトップページを参照してください。  
