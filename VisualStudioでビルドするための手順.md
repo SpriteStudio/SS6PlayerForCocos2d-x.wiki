@@ -36,7 +36,8 @@ cocos new MyGame -p com.mycompany.mygame -l cpp -d D:\projects
 と入力するとD:\projects\MyGameフォルダが作成されます。  
 
 - Visual Studio Community 2017 のインストール  
-[https://www.microsoft.com/ja-jp/dev/default.aspx](https://www.microsoft.com/ja-jp/dev/default.aspx)からCommunity版を入手します。  
+[https://www.microsoft.com/ja-jp/dev/default.aspx](https://www.microsoft.com/ja-jp/dev/default.aspx)  
+からCommunity版を入手します。  
 以下を選択します。 
  - ユニバーサル Windows プラットフォーム開発 
  - C++ によるデスクトップ開発
