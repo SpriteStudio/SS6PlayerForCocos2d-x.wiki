@@ -3,12 +3,14 @@ Visual Studio Community 2017 でビルドする手順です。
 
 ----
 - cocos2d-xを取得します。  
-[http://www.cocos2d-x.org/download](http://www.cocos2d-x.org/download)  からVer3を取得します。    
+[http://www.cocos2d-x.org/download](http://www.cocos2d-x.org/download)  
+からVer3を取得します。    
 Zipファイルを適当なフォルダに解凍します。  
 今回使用したのはCocos2d-x Ver3.16です。  
 
 - Pythonのインストール  
-[https://www.python.org/downloads/release/python-2714/](https://www.python.org/downloads/release/python-2714/)  からWindows x86 MSI installerを取得してインストールします。  
+[https://www.python.org/downloads/release/python-2714/](https://www.python.org/downloads/release/python-2714/)  
+からWindows x86 MSI installerを取得してインストールします。  
 今回使用したのはPython 2.7.14です。  
 コマンドプロンプトから
 ```
