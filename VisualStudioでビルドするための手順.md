@@ -47,6 +47,7 @@ cocos new MyGame -p com.mycompany.mygame -l cpp -d D:\projects
 - ソリューションをビルドします。  
 D:\projects\MyGame\proj.win32\MyGame.slnを開きます。
 プロジェクトの再ターゲットが表示されたらキャンセルし、プロジェクトウィンドウからlibbox2dとlibSpineの右クリックメニュー、プロジェクトの再ターゲットを選択し2017に変更します。  
-ソリューションをビルドします。  
+ソリューションをビルドできることを確認します。  
 
-- プレイヤーの使用方法についてはトップページを参照してください。  
+- プレイヤーを追加します。
+クローン下リポジトリに含まれている[Sampleフォルダ](https://github.com/SpriteStudio/SS6PlayerForCocos2d-x/tree/master/Cocos2d-x_v3/samples/basic)の内容をプロジェクトへ追加します。  
