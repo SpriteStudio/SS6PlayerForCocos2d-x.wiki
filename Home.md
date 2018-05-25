@@ -1,6 +1,6 @@
 ========================================================
 
-# SS6Player For Cocos2d-x v1.3.10
+# SS6Player For Cocos2d-x v1.3.11
 
   Copyright(C) Web Technology Corp. All rights reserved.
 
