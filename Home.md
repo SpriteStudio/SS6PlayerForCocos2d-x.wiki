@@ -1,6 +1,6 @@
 ========================================================
 
-# SS6Player For Cocos2d-x v1.5.2
+# SS6Player For Cocos2d-x v1.6.0
 
   Copyright(C) Web Technology Corp. All rights reserved.
 
@@ -16,14 +16,14 @@ OPTPiX SpriteStudio 6 で制作したアニメーションデータを Cocos2d-x
 過去バージョンについては[対応バージョン一覧](https://github.com/SpriteStudio/SS6PlayerForCocos2d-x/wiki/%E5%AF%BE%E5%BF%9C%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E4%B8%80%E8%A6%A7
 )を参照してください。  
 - 対応するCocos2d-xのバージョン  
-v3系プレイヤー：v3.16.0 での動作検証をしています。  
+v3系プレイヤー：v3.17.0 での動作検証をしています。  
 Visual Studio Community 2017で動作を確認しています。  
 **※上記以外のバージョン、および非正式版(アルファ、ベータ、rc 等)については動作保証していません。  
 また、今後も基本的に正式版のみへの対応となりますのでご注意下さい。**  
 
 - 対応するSpriteStudio 6 SDKのバージョン  
-対応するssbpファイルのフォーマットバージョンは10です。  
-OPTPiX SpriteStudio 6 SDK v1.5.xに含まれるSs6Converterで動作確認をしています。  
+対応するssbpファイルのフォーマットバージョンは11です。  
+OPTPiX SpriteStudio 6 SDK v1.6.xに含まれるSs6Converterで動作確認をしています。  
 
 - 対応するSpriteStudio 6 のバージョン  
 OPTPiX SpriteStudio Ver.6.2.0に対応しています。    
